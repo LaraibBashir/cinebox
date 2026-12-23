@@ -22,12 +22,18 @@ CineBox was a final exam project for a Flutter course at Ashrei Tech Academy. Th
 
 These are the Figma designs supplied by Ashrei Tech Academy for the exam, not screenshots of the running app. The movies and people shown are sample content.
 
-<img src="docs/design/home.jpg" alt="Design: Home with trending and popular movies" height="430">
-<img src="docs/design/search.jpg" alt="Design: Search results" height="430">
-<img src="docs/design/movie-detail.jpg" alt="Design: Movie detail with cast and reviews" height="430">
-<img src="docs/design/watchlist.jpg" alt="Design: Watchlist" height="430">
-<img src="docs/design/profile.jpg" alt="Design: Profile" height="430">
-<img src="docs/design/register.jpg" alt="Design: Create account" height="430">
+<table>
+<tr>
+<td align="center" valign="top"><img src="docs/design/home.jpg" alt="Design: Home with trending and popular movies" width="200"><br><em>Home with trending and popular movies</em></td>
+<td align="center" valign="top"><img src="docs/design/search.jpg" alt="Design: Search results" width="200"><br><em>Search results</em></td>
+<td align="center" valign="top"><img src="docs/design/movie-detail.jpg" alt="Design: Movie detail with cast and reviews" width="200"><br><em>Movie detail with cast and reviews</em></td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="docs/design/watchlist.jpg" alt="Design: Watchlist" width="200"><br><em>Watchlist</em></td>
+<td align="center" valign="top"><img src="docs/design/profile.jpg" alt="Design: Profile" width="200"><br><em>Profile</em></td>
+<td align="center" valign="top"><img src="docs/design/register.jpg" alt="Design: Create account" width="200"><br><em>Create account</em></td>
+</tr>
+</table>
 
 ## Architecture
 
