@@ -18,6 +18,17 @@ CineBox was a final exam project for a Flutter course at Ashrei Tech Academy. Th
 - Add and remove watchlist movies from any screen
 - Edit the display name and view account statistics
 
+## Interface design
+
+These are the Figma designs supplied by Ashrei Tech Academy for the exam, not screenshots of the running app. The movies and people shown are sample content.
+
+<img src="docs/design/home.jpg" alt="Design: Home with trending and popular movies" height="430">
+<img src="docs/design/search.jpg" alt="Design: Search results" height="430">
+<img src="docs/design/movie-detail.jpg" alt="Design: Movie detail with cast and reviews" height="430">
+<img src="docs/design/watchlist.jpg" alt="Design: Watchlist" height="430">
+<img src="docs/design/profile.jpg" alt="Design: Profile" height="430">
+<img src="docs/design/register.jpg" alt="Design: Create account" height="430">
+
 ## Architecture
 
 ```mermaid
