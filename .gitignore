@@ -1,0 +1,15 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins*
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Secrets
+.env
+*.jks
+key.properties

@@ -1,0 +1,28 @@
+name: cinebox
+description: CineBox - Flutter final exam app (Ashrei Tech Academy)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Only the 3 packages allowed in the exam
+  get: ^4.6.6          # GetX: state management, navigation, dependency injection
+  http: ^1.2.2         # API requests
+  get_storage: ^2.1.1  # save the login token on the phone
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
